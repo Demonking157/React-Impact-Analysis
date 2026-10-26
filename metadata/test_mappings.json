@@ -1,0 +1,7 @@
+[
+  {"pathPrefixes":["src/pages/Dashboard.jsx","src/components/NotificationPanel.jsx","src/services/notificationService.js"],"tests":[{"name":"Dashboard Tests","path":"tests/Dashboard.test.jsx","type":"component"}]},
+  {"pathPrefixes":["src/pages/UserManagement.jsx","src/components/UserCard.jsx"],"tests":[{"name":"User Management Tests","path":"tests/UserManagement.test.jsx","type":"component"},{"name":"User Service Tests","path":"tests/userService.test.js","type":"unit"}]},
+  {"pathPrefixes":["src/services/userService.js"],"tests":[{"name":"User Service Tests","path":"tests/userService.test.js","type":"unit"},{"name":"User Management Tests","path":"tests/UserManagement.test.jsx","type":"integration"}]},
+  {"pathPrefixes":["src/pages/Reports.jsx","src/components/ReportTable.jsx"],"tests":[{"name":"Reports Tests","path":"tests/Reports.test.jsx","type":"component"},{"name":"Report Service Tests","path":"tests/reportService.test.js","type":"unit"}]},
+  {"pathPrefixes":["src/services/reportService.js"],"tests":[{"name":"Report Service Tests","path":"tests/reportService.test.js","type":"unit"},{"name":"Reports Tests","path":"tests/Reports.test.jsx","type":"integration"}]}
+]

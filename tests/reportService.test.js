@@ -1,0 +1,1 @@
+import {describe,it,expect} from 'vitest';import {getReports} from '../src/services/reportService';describe('reportService',()=>{it('returns reports',async()=>{expect((await getReports()).length).toBe(3)})});

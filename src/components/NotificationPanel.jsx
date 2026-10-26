@@ -1,0 +1,1 @@
+export default function NotificationPanel({items}){return <section className="panel"><h2>Notifications</h2>{items.map(item=><div className="row" key={item.id}>{item.message}<span className="badge">{item.level}</span></div>)}</section>}

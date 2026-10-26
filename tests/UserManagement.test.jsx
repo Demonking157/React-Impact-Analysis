@@ -1,0 +1,1 @@
+import {render,screen} from '@testing-library/react';import UserManagement from '../src/pages/UserManagement';import {describe,it,expect} from 'vitest';describe('UserManagement',()=>{it('shows add user button',()=>{render(<UserManagement/>);expect(screen.getByRole('button',{name:'Add user'})).toBeInTheDocument()})});

@@ -1,0 +1,1 @@
+import {useState} from 'react';export default function Settings(){const [saved,setSaved]=useState(false);return <section className="panel"><h1>Settings</h1><div className="form"><select aria-label="Environment"><option>Development</option><option>Production</option></select><button onClick={()=>setSaved(true)}>Save</button></div>{saved&&<p>Settings saved.</p>}</section>}

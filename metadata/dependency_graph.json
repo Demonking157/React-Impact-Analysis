@@ -1,0 +1,14 @@
+{
+  "serviceDependencies": [
+    {"source":"dashboard-page","target":"notification-panel"},
+    {"source":"notification-panel","target":"notification-service"},
+    {"source":"user-management-page","target":"user-card"},
+    {"source":"user-management-page","target":"user-service"},
+    {"source":"reports-page","target":"report-table"},
+    {"source":"reports-page","target":"report-service"},
+    {"source":"app-shell","target":"dashboard-page"},
+    {"source":"app-shell","target":"user-management-page"},
+    {"source":"app-shell","target":"reports-page"},
+    {"source":"app-shell","target":"settings-page"}
+  ]
+}

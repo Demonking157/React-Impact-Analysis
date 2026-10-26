@@ -1,0 +1,1 @@
+import {useEffect,useState} from 'react';import ReportTable from '../components/ReportTable';import {getReports} from '../services/reportService';export default function Reports(){const [reports,setReports]=useState([]);useEffect(()=>{getReports().then(setReports)},[]);return <section className="panel"><h1>Reports</h1><ReportTable reports={reports}/></section>}

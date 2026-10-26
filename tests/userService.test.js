@@ -1,0 +1,1 @@
+import {describe,it,expect} from 'vitest';import {getUsers} from '../src/services/userService';describe('userService',()=>{it('returns users',async()=>{expect((await getUsers()).length).toBeGreaterThan(0)})});

@@ -1,0 +1,13 @@
+[
+  {"name":"app-shell","pathPrefixes":["src/App.jsx","src/main.jsx","src/components/Navbar.jsx"],"owner":"Frontend Platform Team","criticality":"high"},
+  {"name":"dashboard-page","pathPrefixes":["src/pages/Dashboard.jsx"],"owner":"Experience Team","criticality":"medium"},
+  {"name":"notification-panel","pathPrefixes":["src/components/NotificationPanel.jsx"],"owner":"Experience Team","criticality":"medium"},
+  {"name":"notification-service","pathPrefixes":["src/services/notificationService.js"],"owner":"Integration Team","criticality":"medium"},
+  {"name":"user-management-page","pathPrefixes":["src/pages/UserManagement.jsx"],"owner":"Identity Team","criticality":"high"},
+  {"name":"user-card","pathPrefixes":["src/components/UserCard.jsx"],"owner":"Identity Team","criticality":"medium"},
+  {"name":"user-service","pathPrefixes":["src/services/userService.js"],"owner":"Identity Team","criticality":"critical"},
+  {"name":"reports-page","pathPrefixes":["src/pages/Reports.jsx"],"owner":"Analytics Team","criticality":"high"},
+  {"name":"report-table","pathPrefixes":["src/components/ReportTable.jsx"],"owner":"Analytics Team","criticality":"medium"},
+  {"name":"report-service","pathPrefixes":["src/services/reportService.js"],"owner":"Analytics Team","criticality":"high"},
+  {"name":"settings-page","pathPrefixes":["src/pages/Settings.jsx"],"owner":"Frontend Platform Team","criticality":"low"}
+]

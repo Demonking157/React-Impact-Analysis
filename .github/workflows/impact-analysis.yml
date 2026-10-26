@@ -1,0 +1,28 @@
+name: GitHub Feature Branch Impact Analysis
+run-name: Impact analysis for ${{ github.ref_name }} at ${{ github.sha }}
+on:
+  push:
+    branches-ignore: [main, master]
+    paths-ignore: [".github/**", ".vscode/**", ".gitignore"]
+  workflow_dispatch:
+    inputs:
+      base_sha:
+        description: Optional base SHA; defaults to merge base with default branch
+        required: false
+      head_sha:
+        description: Optional head SHA; defaults to HEAD
+        required: false
+permissions:
+  contents: read
+concurrency:
+  group: impact-analysis-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  impact-analysis:
+    uses: Demonking157/UC05-agent/.github/workflows/impact-analysis.yml@main
+    with:
+      base_sha: ${{ inputs.base_sha }}
+      head_sha: ${{ inputs.head_sha }}
+    secrets:
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      UC05_AGENT_TOKEN: ${{ secrets.UC05_AGENT_TOKEN }}

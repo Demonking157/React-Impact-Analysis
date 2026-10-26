@@ -1,0 +1,29 @@
+name: Refresh Impact Metadata
+run-name: Metadata refresh for ${{ github.ref_name }} at ${{ github.sha }}
+on:
+  push:
+    branches: [main]
+    paths: ["src/**/*.js", "src/**/*.jsx", "tests/**/*.js", "tests/**/*.jsx", "package.json", "vite.config.js"]
+  workflow_dispatch:
+    inputs:
+      base_sha:
+        description: Base commit to compare; defaults to HEAD~1
+        required: false
+      head_sha:
+        description: Head commit to compare; defaults to HEAD
+        required: false
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: impact-metadata-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  propose-metadata:
+    uses: Demonking157/UC05-agent/.github/workflows/metadata-refresh.yml@main
+    with:
+      base_sha: ${{ inputs.base_sha }}
+      head_sha: ${{ inputs.head_sha }}
+    secrets:
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      UC05_AGENT_TOKEN: ${{ secrets.UC05_AGENT_TOKEN }}

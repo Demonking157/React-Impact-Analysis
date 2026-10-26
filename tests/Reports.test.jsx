@@ -1,0 +1,1 @@
+import {render,screen} from '@testing-library/react';import Reports from '../src/pages/Reports';import {describe,it,expect} from 'vitest';describe('Reports',()=>{it('shows reports heading',()=>{render(<Reports/>);expect(screen.getByRole('heading',{name:'Reports'})).toBeInTheDocument()})});

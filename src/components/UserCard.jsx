@@ -1,0 +1,1 @@
+export default function UserCard({user,onRemove}){return <div className="row"><div><strong>{user.name}</strong><div>{user.email}</div></div><div><span className="badge">{user.role}</span> <button onClick={()=>onRemove(user.id)}>Remove</button></div></div>}

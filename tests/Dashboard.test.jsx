@@ -1,0 +1,1 @@
+import {render,screen} from '@testing-library/react';import Dashboard from '../src/pages/Dashboard';import {describe,it,expect} from 'vitest';describe('Dashboard',()=>{it('shows dashboard heading',()=>{render(<Dashboard/>);expect(screen.getByRole('heading',{name:'Dashboard'})).toBeInTheDocument()})});

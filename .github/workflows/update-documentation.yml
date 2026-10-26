@@ -1,0 +1,30 @@
+name: Refresh Repository Documentation
+run-name: Documentation refresh for ${{ github.ref_name }} at ${{ github.sha }}
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["docs/**", ".github/**", ".vscode/**", "metadata/**", "*.md"]
+  workflow_dispatch:
+    inputs:
+      full_regeneration:
+        description: Document every module from full source
+        type: boolean
+        default: false
+      base_sha:
+        description: Optional base commit for incremental mode
+        required: false
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: update-documentation
+  cancel-in-progress: false
+jobs:
+  update-docs:
+    uses: Demonking157/UC05-agent/.github/workflows/update-documentation.yml@main
+    with:
+      full_regeneration: ${{ inputs.full_regeneration == true }}
+      base_sha: ${{ inputs.base_sha }}
+    secrets:
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      UC05_AGENT_TOKEN: ${{ secrets.UC05_AGENT_TOKEN }}

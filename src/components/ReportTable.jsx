@@ -1,0 +1,1 @@
+export default function ReportTable({reports}){return <table><thead><tr><th>Report</th><th>Owner</th><th>Status</th></tr></thead><tbody>{reports.map(r=><tr key={r.id}><td>{r.name}</td><td>{r.owner}</td><td><span className="badge">{r.status}</span></td></tr>)}</tbody></table>}

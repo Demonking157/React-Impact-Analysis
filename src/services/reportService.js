@@ -1,0 +1,1 @@
+export async function getReports(){return [{id:1,name:'Customer Usage',owner:'Analytics Team',status:'Ready'},{id:2,name:'Monthly Revenue',owner:'Finance Team',status:'Processing'},{id:3,name:'Service Health',owner:'Platform Team',status:'Ready'}]}

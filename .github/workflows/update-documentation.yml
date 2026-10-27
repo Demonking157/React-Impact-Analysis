@@ -21,7 +21,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   update-docs:
-    uses: Demonking157/UC05-agent/.github/workflows/update-documentation.yml@main
+    uses: Demonking157/UC05-Agent/.github/workflows/update-documentation.yml@main
     with:
       full_regeneration: ${{ inputs.full_regeneration == true }}
       base_sha: ${{ inputs.base_sha }}

@@ -1,14 +1,22 @@
 {
   "serviceDependencies": [
-    {"source":"dashboard-page","target":"notification-panel"},
-    {"source":"notification-panel","target":"notification-service"},
-    {"source":"user-management-page","target":"user-card"},
-    {"source":"user-management-page","target":"user-service"},
-    {"source":"reports-page","target":"report-table"},
-    {"source":"reports-page","target":"report-service"},
-    {"source":"app-shell","target":"dashboard-page"},
-    {"source":"app-shell","target":"user-management-page"},
-    {"source":"app-shell","target":"reports-page"},
-    {"source":"app-shell","target":"settings-page"}
-  ]
+    {"source": "notification-panel",   "target": "dashboard-page"},
+    {"source": "notification-service", "target": "notification-panel"},
+    {"source": "user-card",            "target": "user-management-page"},
+    {"source": "user-service",         "target": "user-management-page"},
+    {"source": "report-table",         "target": "reports-page"},
+    {"source": "report-service",       "target": "reports-page"},
+    {"source": "dashboard-page",       "target": "app-shell"},
+    {"source": "user-management-page", "target": "app-shell"},
+    {"source": "reports-page",         "target": "app-shell"},
+    {"source": "settings-page",        "target": "app-shell"}
+  ],
+  "apiConsumers": [
+    {"provider": "notification-service", "consumer": "notification-panel",   "consumerType": "internal_service"},
+    {"provider": "user-service",         "consumer": "user-management-page", "consumerType": "internal_service"},
+    {"provider": "report-service",       "consumer": "reports-page",         "consumerType": "internal_service"}
+  ],
+  "apiContractConsumers": [],
+  "contractArtifacts": [],
+  "columnLineage": []
 }

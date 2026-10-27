@@ -37,7 +37,7 @@ export default function Reports() {
           value={status}
         >
           <option value="All">All statuses</option>
-          <option value="Ready">Ready</option>
+          {/* <option value="Ready">Ready</option> */}
           <option value="Processing">Processing</option>
         </select>
       </div>

@@ -36,7 +36,7 @@ export default function Reports() {
           onChange={(event) => setStatus(event.target.value)}
           value={status}
         >
-          
+          <option value="All">All statuses</option>
           <option value="Ready">Ready</option>
           <option value="Processing">Processing</option>
         </select>

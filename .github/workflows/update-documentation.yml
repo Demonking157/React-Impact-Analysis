@@ -21,10 +21,10 @@ concurrency:
   cancel-in-progress: false
 jobs:
   update-docs:
-    uses: Demonking157/UC05-Agent/.github/workflows/update-documentation.yml@main
+    uses: Demonking157/UC05-agent/.github/workflows/update-documentation.yml@main
     with:
       full_regeneration: ${{ inputs.full_regeneration == true }}
       base_sha: ${{ inputs.base_sha }}
     secrets:
-      LLM_API_KEY: AQ.Ab8RN6JWpnkO9yUlxHKzXHsXy94HsMHwZz1C9z43WimmKuysVA
-      UC05_AGENT_TOKEN: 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
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      UC05_AGENT_TOKEN: ${{ secrets.UC05_AGENT_TOKEN }}

@@ -20,10 +20,10 @@ concurrency:
   cancel-in-progress: false
 jobs:
   propose-metadata:
-    uses: Demonking157/UC05-Agent/.github/workflows/metadata-refresh.yml@main
+    uses: Demonking157/UC05-agent/.github/workflows/metadata-refresh.yml@main
     with:
       base_sha: ${{ inputs.base_sha }}
       head_sha: ${{ inputs.head_sha }}
     secrets:
-      LLM_API_KEY: AQ.Ab8RN6JWpnkO9yUlxHKzXHsXy94HsMHwZz1C9z43WimmKuysVA
-      UC05_AGENT_TOKEN: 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
+      LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+      UC05_AGENT_TOKEN: ${{ secrets.UC05_AGENT_TOKEN }}

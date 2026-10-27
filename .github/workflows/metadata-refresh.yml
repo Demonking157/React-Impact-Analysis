@@ -20,7 +20,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   propose-metadata:
-    uses: Demonking157/UC05-agent/.github/workflows/metadata-refresh.yml@main
+    uses: Demonking157/UC05-Agent/.github/workflows/metadata-refresh.yml@main
     with:
       base_sha: ${{ inputs.base_sha }}
       head_sha: ${{ inputs.head_sha }}

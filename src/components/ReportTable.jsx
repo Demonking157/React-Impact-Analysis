@@ -12,12 +12,9 @@ export default function ReportTable({ reports }) {
         {reports.length ? (
           reports.map((report) => (
             <tr key={report.id}>
-              
               <td>{report.name}</td>
-              
-              <td>
-                <span className="badge">{report.status}</span>
-              </td>
+              <td>{report.owner}</td>
+              <td><span className="badge">{report.status}</span></td>
             </tr>
           ))
         ) : (

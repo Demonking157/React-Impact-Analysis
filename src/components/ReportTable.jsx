@@ -13,7 +13,7 @@ export default function ReportTable({ reports }) {
           reports.map((report) => (
             <tr key={report.id}>
               <td>{report.name}</td>
-              <td>{report.owner}</td>
+              <td>{report.owner
               <td><span className="badge">{report.status}</span></td>
             </tr>
           ))

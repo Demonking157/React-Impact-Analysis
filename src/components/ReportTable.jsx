@@ -22,7 +22,7 @@ export default function ReportTable({ reports }) {
           ))
         ) : (
           <tr>
-            <td colSpan="3">No reports found.</td>
+            <td colSpan="3">No reports found.
           </tr>
         )}
       </tbody>

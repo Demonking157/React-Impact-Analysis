@@ -18,6 +18,13 @@ npm run build
 
 ## GitHub setup
 
+The impact-analysis workflow uses Google's Gemini OpenAI-compatible endpoint by default.
+Set the `LLM_API_KEY` repository Actions secret to a valid Gemini API key created in
+[Google AI Studio](https://aistudio.google.com/apikey). Do not use an OAuth access token
+or an API key from another provider. Store only the key value; the workflow formats the
+authorization header. Replace the secret under **Settings → Secrets and variables →
+Actions** if the LLM reports an authentication error.
+
 Create repository secrets:
 
 - `LLM_API_KEY`

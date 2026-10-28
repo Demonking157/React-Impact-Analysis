@@ -13,6 +13,7 @@ describe('Reports', () => {
     render(<Reports />);
 
     await screen.findByText('Customer Usage');
+    expect(screen.getByText('Analytics Team')).toBeInTheDocument();
     fireEvent.change(screen.getByRole('searchbox', { name: 'Search reports' }), {
       target: { value: 'finance' },
     });

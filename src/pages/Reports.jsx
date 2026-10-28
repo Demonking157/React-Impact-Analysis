@@ -6,6 +6,7 @@ export default function Reports() {
   const [reports, setReports] = useState([]);
   const [search, setSearch] = useState('');
   const [status, setStatus] = useState('All');
+  const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     getReports().then(setReports);
@@ -22,7 +23,7 @@ export default function Reports() {
 
   return (
     <section className="panel">
-      <h1>Reports</h1>
+      <h1>Reports{loading.test ? ' (Loading...)' : ''}</h1>
       <div className="form">
         <input
           aria-label="Search reports"
@@ -37,7 +38,7 @@ export default function Reports() {
           value={status}
         >
           <option value="All">All statuses</option>
-          <option value="Ready">Ready
+          <option value="Ready">Ready</option>
           <option value="Processing">Processing</option>
         </select>
       </div>
